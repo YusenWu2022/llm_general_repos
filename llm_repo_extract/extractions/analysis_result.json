@@ -1,0 +1,2498 @@
+{
+  "repo_path": "https://github.com/hyp1231/awesome-llm-powered-agent.git",
+  "extracted_info": {
+    "raw_response": "模拟响应: 已处理长度为79647的prompt",
+    "file_analyses": [],
+    "subdir_analyses": {
+      "advanced_ai_agents": {
+        "raw_response": "模拟响应: 已处理长度为44245的prompt",
+        "file_analyses": [],
+        "subdir_analyses": {
+          "advanced_ai_agents/autonomous_game_playing_agent_apps": {
+            "raw_response": "模拟响应: 已处理长度为1299的prompt",
+            "file_analyses": [],
+            "subdir_analyses": {
+              "advanced_ai_agents/autonomous_game_playing_agent_apps/ai_3dpygame_r1": {
+                "raw_response": "模拟响应: 已处理长度为529的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为6966的prompt",
+                    "file_path": "advanced_ai_agents/autonomous_game_playing_agent_apps/ai_3dpygame_r1/ai_3dpygame_r1.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/autonomous_game_playing_agent_apps/ai_chess_agent": {
+                "raw_response": "模拟响应: 已处理长度为529的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为9847的prompt",
+                    "file_path": "advanced_ai_agents/autonomous_game_playing_agent_apps/ai_chess_agent/ai_chess_agent.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/autonomous_game_playing_agent_apps/ai_tic_tac_toe_agent": {
+                "raw_response": "模拟响应: 已处理长度为1007的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为12180的prompt",
+                    "file_path": "advanced_ai_agents/autonomous_game_playing_agent_apps/ai_tic_tac_toe_agent/app.py"
+                  },
+                  {
+                    "raw_response": "模拟响应: 已处理长度为11447的prompt",
+                    "file_path": "advanced_ai_agents/autonomous_game_playing_agent_apps/ai_tic_tac_toe_agent/utils.py"
+                  },
+                  {
+                    "raw_response": "模拟响应: 已处理长度为6123的prompt",
+                    "file_path": "advanced_ai_agents/autonomous_game_playing_agent_apps/ai_tic_tac_toe_agent/agents.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              }
+            }
+          },
+          "advanced_ai_agents/multi_agent_apps": {
+            "raw_response": "模拟响应: 已处理长度为33667的prompt",
+            "file_analyses": [],
+            "subdir_analyses": {
+              "advanced_ai_agents/multi_agent_apps/ai_aqi_analysis_agent": {
+                "raw_response": "模拟响应: 已处理长度为782的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为10243的prompt",
+                    "file_path": "advanced_ai_agents/multi_agent_apps/ai_aqi_analysis_agent/ai_aqi_analysis_agent_gradio.py"
+                  },
+                  {
+                    "raw_response": "模拟响应: 已处理长度为9786的prompt",
+                    "file_path": "advanced_ai_agents/multi_agent_apps/ai_aqi_analysis_agent/ai_aqi_analysis_agent_streamlit.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/multi_agent_apps/ai_speech_trainer_agent": {
+                "raw_response": "模拟响应: 已处理长度为2809的prompt",
+                "file_analyses": [],
+                "subdir_analyses": {
+                  "advanced_ai_agents/multi_agent_apps/ai_speech_trainer_agent/backend": {
+                    "raw_response": "模拟响应: 已处理长度为1903的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为1694的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/ai_speech_trainer_agent/backend/main.py"
+                      }
+                    ],
+                    "subdir_analyses": {
+                      "advanced_ai_agents/multi_agent_apps/ai_speech_trainer_agent/backend/agents": {
+                        "raw_response": "模拟响应: 已处理长度为2059的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为5450的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_speech_trainer_agent/backend/agents/coordinator_agent.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2446的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_speech_trainer_agent/backend/agents/voice_analysis_agent.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为4071的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_speech_trainer_agent/backend/agents/feedback_agent.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2498的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_speech_trainer_agent/backend/agents/content_analysis_agent.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2901的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_speech_trainer_agent/backend/agents/facial_expression_agent.py"
+                          }
+                        ],
+                        "subdir_analyses": {
+                          "advanced_ai_agents/multi_agent_apps/ai_speech_trainer_agent/backend/agents/tools": {
+                            "raw_response": "模拟响应: 已处理长度为860的prompt",
+                            "file_analyses": [
+                              {
+                                "raw_response": "模拟响应: 已处理长度为5220的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/ai_speech_trainer_agent/backend/agents/tools/voice_analysis_tool.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为5304的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/ai_speech_trainer_agent/backend/agents/tools/facial_expression_tool.py"
+                              }
+                            ],
+                            "subdir_analyses": {}
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "advanced_ai_agents/multi_agent_apps/ai_speech_trainer_agent/frontend": {
+                    "raw_response": "模拟响应: 已处理长度为1229的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为991的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/ai_speech_trainer_agent/frontend/sidebar.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为1194的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/ai_speech_trainer_agent/frontend/page_congif.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为5972的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/ai_speech_trainer_agent/frontend/Home.py"
+                      }
+                    ],
+                    "subdir_analyses": {
+                      "advanced_ai_agents/multi_agent_apps/ai_speech_trainer_agent/frontend/pages": {
+                        "raw_response": "模拟响应: 已处理长度为543的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为4479的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_speech_trainer_agent/frontend/pages/1 - Feedback.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      }
+                    }
+                  }
+                }
+              },
+              "advanced_ai_agents/multi_agent_apps/multi_agent_researcher": {
+                "raw_response": "模拟响应: 已处理长度为738的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为2775的prompt",
+                    "file_path": "advanced_ai_agents/multi_agent_apps/multi_agent_researcher/research_agent.py"
+                  },
+                  {
+                    "raw_response": "模拟响应: 已处理长度为2459的prompt",
+                    "file_path": "advanced_ai_agents/multi_agent_apps/multi_agent_researcher/research_agent_llama3.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/multi_agent_apps/ai_Self-Evolving_agent": {
+                "raw_response": "模拟响应: 已处理长度为515的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为3735的prompt",
+                    "file_path": "advanced_ai_agents/multi_agent_apps/ai_Self-Evolving_agent/ai_Self-Evolving_agent.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/multi_agent_apps/ai_mental_wellbeing_agent": {
+                "raw_response": "模拟响应: 已处理长度为531的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为11542的prompt",
+                    "file_path": "advanced_ai_agents/multi_agent_apps/ai_mental_wellbeing_agent/ai_mental_wellbeing_agent.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/multi_agent_apps/product_launch_intelligence_agent": {
+                "raw_response": "模拟响应: 已处理长度为571的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为22759的prompt",
+                    "file_path": "advanced_ai_agents/multi_agent_apps/product_launch_intelligence_agent/product_launch_intelligence_agent.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/multi_agent_apps/agent_teams": {
+                "raw_response": "模拟响应: 已处理长度为9883的prompt",
+                "file_analyses": [],
+                "subdir_analyses": {
+                  "advanced_ai_agents/multi_agent_apps/agent_teams/ai_competitor_intelligence_agent_team": {
+                    "raw_response": "模拟响应: 已处理长度为595的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为17022的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_competitor_intelligence_agent_team/competitor_agent_team.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  },
+                  "advanced_ai_agents/multi_agent_apps/agent_teams/ai_real_estate_agent_team": {
+                    "raw_response": "模拟响应: 已处理长度为857的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为35113的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_real_estate_agent_team/ai_real_estate_agent_team.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为34640的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_real_estate_agent_team/local_ai_real_estate_agent_team.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  },
+                  "advanced_ai_agents/multi_agent_apps/agent_teams/ai_services_agency": {
+                    "raw_response": "模拟响应: 已处理长度为508的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为17280的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_services_agency/agency.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  },
+                  "advanced_ai_agents/multi_agent_apps/agent_teams/multimodal_design_agent_team": {
+                    "raw_response": "模拟响应: 已处理长度为560的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为11537的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/multimodal_design_agent_team/design_agent_team.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  },
+                  "advanced_ai_agents/multi_agent_apps/agent_teams/ai_recruitment_agent_team": {
+                    "raw_response": "模拟响应: 已处理长度为567的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为22668的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_recruitment_agent_team/ai_recruitment_agent_team.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  },
+                  "advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team": {
+                    "raw_response": "模拟响应: 已处理长度为807的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为19168的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team/legal_agent_team.py"
+                      }
+                    ],
+                    "subdir_analyses": {
+                      "advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team/local_ai_legal_agent_team": {
+                        "raw_response": "模拟响应: 已处理长度为611的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为12719的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_legal_agent_team/local_ai_legal_agent_team/local_legal_agent.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      }
+                    }
+                  },
+                  "advanced_ai_agents/multi_agent_apps/agent_teams/ai_finance_agent_team": {
+                    "raw_response": "模拟响应: 已处理长度为540的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为1706的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_finance_agent_team/finance_agent_team.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  },
+                  "advanced_ai_agents/multi_agent_apps/agent_teams/multimodal_coding_agent_team": {
+                    "raw_response": "模拟响应: 已处理长度为562的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为11308的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/multimodal_coding_agent_team/ai_coding_agent_o3.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  },
+                  "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team": {
+                    "raw_response": "模拟响应: 已处理长度为6634的prompt",
+                    "file_analyses": [],
+                    "subdir_analyses": {
+                      "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend": {
+                        "raw_response": "模拟响应: 已处理长度为6214的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为914的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/main.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为868的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/travel_planning_team.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2510的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/broswer.py"
+                          }
+                        ],
+                        "subdir_analyses": {
+                          "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/api": {
+                            "raw_response": "模拟响应: 已处理长度为839的prompt",
+                            "file_analyses": [
+                              {
+                                "raw_response": "模拟响应: 已处理长度为1832的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/api/app.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为448的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/api/__init__.py"
+                              }
+                            ],
+                            "subdir_analyses": {}
+                          },
+                          "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/models": {
+                            "raw_response": "模拟响应: 已处理长度为1698的prompt",
+                            "file_analyses": [
+                              {
+                                "raw_response": "模拟响应: 已处理长度为1589的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/models/hotel.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为3428的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/models/trip_db.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为4239的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/models/travel_plan.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为1975的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/models/plan_task.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为1674的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/models/flight.py"
+                              }
+                            ],
+                            "subdir_analyses": {}
+                          },
+                          "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/tools": {
+                            "raw_response": "模拟响应: 已处理长度为1434的prompt",
+                            "file_analyses": [
+                              {
+                                "raw_response": "模拟响应: 已处理长度为2342的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/tools/kayak_hotel.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为2583的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/tools/kayak_flight.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为2184的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/tools/google_flight.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为1241的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/tools/scrape.py"
+                              }
+                            ],
+                            "subdir_analyses": {}
+                          },
+                          "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/router": {
+                            "raw_response": "模拟响应: 已处理长度为578的prompt",
+                            "file_analyses": [
+                              {
+                                "raw_response": "模拟响应: 已处理长度为3507的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/router/plan.py"
+                              }
+                            ],
+                            "subdir_analyses": {}
+                          },
+                          "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/services": {
+                            "raw_response": "模拟响应: 已处理长度为888的prompt",
+                            "file_analyses": [
+                              {
+                                "raw_response": "模拟响应: 已处理长度为15798的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/services/plan_service.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为4562的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/services/db_service.py"
+                              }
+                            ],
+                            "subdir_analyses": {}
+                          },
+                          "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/config": {
+                            "raw_response": "模拟响应: 已处理长度为850的prompt",
+                            "file_analyses": [
+                              {
+                                "raw_response": "模拟响应: 已处理长度为4170的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/config/logger.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为890的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/config/llm.py"
+                              }
+                            ],
+                            "subdir_analyses": {}
+                          },
+                          "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/agents": {
+                            "raw_response": "模拟响应: 已处理长度为2536的prompt",
+                            "file_analyses": [
+                              {
+                                "raw_response": "模拟响应: 已处理长度为12354的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/agents/team.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为3352的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/agents/hotel.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为4980的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/agents/structured_output.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为2712的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/agents/destination.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为4256的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/agents/food.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为3521的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/agents/flight.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为2145的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/agents/budget.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为6281的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/agents/itinerary.py"
+                              }
+                            ],
+                            "subdir_analyses": {}
+                          },
+                          "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/repository": {
+                            "raw_response": "模拟响应: 已处理长度为933的prompt",
+                            "file_analyses": [
+                              {
+                                "raw_response": "模拟响应: 已处理长度为6048的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/repository/trip_plan_repository.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为2914的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_travel_planner_agent_team/backend/repository/plan_task_repository.py"
+                              }
+                            ],
+                            "subdir_analyses": {}
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "advanced_ai_agents/multi_agent_apps/agent_teams/ai_game_design_agent_team": {
+                    "raw_response": "模拟响应: 已处理长度为561的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为13956的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_game_design_agent_team/game_design_agent_team.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  },
+                  "advanced_ai_agents/multi_agent_apps/agent_teams/ai_teaching_agent_team": {
+                    "raw_response": "模拟响应: 已处理长度为546的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为11499的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/agent_teams/ai_teaching_agent_team/teaching_agent_team.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  }
+                }
+              },
+              "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents": {
+                "raw_response": "模拟响应: 已处理长度为18038的prompt",
+                "file_analyses": [],
+                "subdir_analyses": {
+                  "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong": {
+                    "raw_response": "模拟响应: 已处理长度为17828的prompt",
+                    "file_analyses": [
+                      {
+                        "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/__init__.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为1254的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/pack_demo.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为7732的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/main.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为2629的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/bootstrap_demo.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为692的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/celery_worker.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为8106的prompt",
+                        "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/scheduler.py"
+                      }
+                    ],
+                    "subdir_analyses": {
+                      "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/utils": {
+                        "raw_response": "模拟响应: 已处理长度为2892的prompt",
+                        "file_analyses": [
+                          {
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/utils/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为7525的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/utils/get_articles.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为623的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/utils/load_api_keys.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为4090的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/utils/text_to_audio_kokoro.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2742的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/utils/rss_feed_parser.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2903的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/utils/crawl_url.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为3528的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/utils/tts_engine_selector.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为8781的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/utils/text_to_audio_openai.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2675的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/utils/translate_podcast.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为7576的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/utils/text_to_audio_elevenslab.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      },
+                      "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/integrations": {
+                        "raw_response": "模拟响应: 已处理长度为558的prompt",
+                        "file_analyses": [],
+                        "subdir_analyses": {
+                          "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/integrations/slack": {
+                            "raw_response": "模拟响应: 已处理长度为573的prompt",
+                            "file_analyses": [
+                              {
+                                "raw_response": "模拟响应: 已处理长度为49676的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/integrations/slack/chat.py"
+                              }
+                            ],
+                            "subdir_analyses": {}
+                          }
+                        }
+                      },
+                      "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/routers": {
+                        "raw_response": "模拟响应: 已处理长度为2399的prompt",
+                        "file_analyses": [
+                          {
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/routers/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为4037的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/routers/podcast_config_router.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为7634的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/routers/podcast_router.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2539的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/routers/async_podcast_agent_router.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为8383的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/routers/social_media_router.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2514的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/routers/article_router.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为5211的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/routers/source_router.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为4261的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/routers/task_router.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      },
+                      "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/models": {
+                        "raw_response": "模拟响应: 已处理长度为2315的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为1563的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/models/podcast_config_schemas.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2379的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/models/podcast_schemas.py"
+                          },
+                          {
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/models/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2026的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/models/social_media_schemas.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为1782的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/models/source_schemas.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为1048的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/models/article_schemas.py"
+                          },
+                          {
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/models/schemas.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为3772的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/models/tasks_schemas.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      },
+                      "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools": {
+                        "raw_response": "模拟响应: 已处理长度为5814的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2594的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/wikipedia_search.py"
+                          },
+                          {
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为6123的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/browser_crawler.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为4033的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/web_search.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为1368的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/user_source_selection.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为5693的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/social_media_search.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为1430的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/ui_manager.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为1854的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/google_news_discovery.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为7966的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/jikan_search.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为3302的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/search_articles.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为8465的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/session_state_manager.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为6811的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/embedding_search.py"
+                          }
+                        ],
+                        "subdir_analyses": {
+                          "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/social": {
+                            "raw_response": "模拟响应: 已处理长度为2915的prompt",
+                            "file_analyses": [
+                              {
+                                "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/social/__init__.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为493的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/social/config.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为3665的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/social/x_scraper.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为5053的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/social/x_post_extractor.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为5936的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/social/db.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为595的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/social/session_setup.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为4522的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/social/x_agent.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为3982的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/social/browser.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为5177的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/social/fb_scraper.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为18162的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/social/fb_post_extractor.py"
+                              }
+                            ],
+                            "subdir_analyses": {}
+                          },
+                          "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/pipeline": {
+                            "raw_response": "模拟响应: 已处理长度为1417的prompt",
+                            "file_analyses": [
+                              {
+                                "raw_response": "模拟响应: 已处理长度为4735的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/pipeline/search_agent.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为6114的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/pipeline/script_agent.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为4184的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/pipeline/image_generate_agent.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为6260的prompt",
+                                "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tools/pipeline/scrape_agent.py"
+                              }
+                            ],
+                            "subdir_analyses": {}
+                          }
+                        }
+                      },
+                      "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/processors": {
+                        "raw_response": "模拟响应: 已处理长度为2773的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为3987的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/processors/feed_processor.py"
+                          },
+                          {
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/processors/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为1125的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/processors/fb_scraper_processor.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为7955的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/processors/ai_analysis_processor.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为3807的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/processors/url_processor.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为1076的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/processors/x_scraper_processor.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为9183的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/processors/embedding_processor.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为13085的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/processors/faiss_indexing_processor.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为14289的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/processors/podcast_generator_processor.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      },
+                      "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/services": {
+                        "raw_response": "模拟响应: 已处理长度为3757的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为16334的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/services/podcast_service.py"
+                          },
+                          {
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/services/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为7264的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/services/internal_session_service.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为3057的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/services/db_service.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为19205的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/services/source_service.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为8509的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/services/article_service.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2887的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/services/celery_app.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为13995的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/services/task_service.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为3748的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/services/celery_tasks.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为19779的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/services/async_podcast_agent_service.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为28111的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/services/social_media_service.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为14926的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/services/db_init.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为7640的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/services/podcast_config_service.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      },
+                      "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tests": {
+                        "raw_response": "模拟响应: 已处理长度为1835的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为767的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tests/tool_browseruse_test.py"
+                          },
+                          {
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tests/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为1161的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tests/index_faiss_test.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为7112的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tests/embedding_search_test.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为952的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tests/agent_agno_test.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2281的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/tests/tts_kokoro_test.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      },
+                      "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/agents": {
+                        "raw_response": "模拟响应: 已处理长度为1621的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为5844的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/agents/search_agent.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为14630的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/agents/audio_generate_agent.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为6919的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/agents/script_agent.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为4922的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/agents/image_generate_agent.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为7061的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/agents/scrape_agent.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      },
+                      "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/db": {
+                        "raw_response": "模拟响应: 已处理长度为2450的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为1086的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/db/connection.py"
+                          },
+                          {
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/db/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为4456的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/db/podcasts.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2251的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/db/config.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为10681的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/db/agent_config_v2.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为6655的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/db/feeds.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为9862的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/db/articles.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为8020的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/db/tasks.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为6724的prompt",
+                            "file_path": "advanced_ai_agents/multi_agent_apps/ai_news_and_podcast_agents/beifong/db/podcast_configs.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      }
+                    }
+                  }
+                }
+              },
+              "advanced_ai_agents/multi_agent_apps/ai_financial_coach_agent": {
+                "raw_response": "模拟响应: 已处理长度为526的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为42481的prompt",
+                    "file_path": "advanced_ai_agents/multi_agent_apps/ai_financial_coach_agent/ai_financial_coach_agent.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/multi_agent_apps/ai_domain_deep_research_agent": {
+                "raw_response": "模拟响应: 已处理长度为551的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为10961的prompt",
+                    "file_path": "advanced_ai_agents/multi_agent_apps/ai_domain_deep_research_agent/ai_domain_deep_research_agent.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/multi_agent_apps/ai_email_gtm_outreach_agent": {
+                "raw_response": "模拟响应: 已处理长度为541的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为15745的prompt",
+                    "file_path": "advanced_ai_agents/multi_agent_apps/ai_email_gtm_outreach_agent/ai_email_gtm_outreach_agent.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              }
+            }
+          },
+          "advanced_ai_agents/single_agent_apps": {
+            "raw_response": "模拟响应: 已处理长度为8000的prompt",
+            "file_analyses": [],
+            "subdir_analyses": {
+              "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent": {
+                "raw_response": "模拟响应: 已处理长度为4253的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为895的prompt",
+                    "file_path": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/main.py"
+                  }
+                ],
+                "subdir_analyses": {
+                  "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use": {
+                    "raw_response": "模拟响应: 已处理长度为3826的prompt",
+                    "file_analyses": [
+                      {
+                        "file_path": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/__init__.py"
+                      }
+                    ],
+                    "subdir_analyses": {
+                      "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/desktop": {
+                        "raw_response": "模拟响应: 已处理长度为1091的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为1340的prompt",
+                            "file_path": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/desktop/views.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为5698的prompt",
+                            "file_path": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/desktop/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为567的prompt",
+                            "file_path": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/desktop/config.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      },
+                      "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/agent": {
+                        "raw_response": "模拟响应: 已处理长度为2566的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为1938的prompt",
+                            "file_path": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/agent/views.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为472的prompt",
+                            "file_path": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/agent/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2420的prompt",
+                            "file_path": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/agent/utils.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为7015的prompt",
+                            "file_path": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/agent/service.py"
+                          }
+                        ],
+                        "subdir_analyses": {
+                          "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/agent/registry": {
+                            "raw_response": "模拟响应: 已处理长度为861的prompt",
+                            "file_analyses": [
+                              {
+                                "raw_response": "模拟响应: 已处理长度为676的prompt",
+                                "file_path": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/agent/registry/views.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为1908的prompt",
+                                "file_path": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/agent/registry/service.py"
+                              }
+                            ],
+                            "subdir_analyses": {}
+                          },
+                          "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/agent/tools": {
+                            "raw_response": "模拟响应: 已处理长度为1079的prompt",
+                            "file_analyses": [
+                              {
+                                "raw_response": "模拟响应: 已处理长度为3628的prompt",
+                                "file_path": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/agent/tools/views.py"
+                              },
+                              {
+                                "file_path": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/agent/tools/__init__.py"
+                              },
+                              {
+                                "raw_response": "模拟响应: 已处理长度为7594的prompt",
+                                "file_path": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/agent/tools/service.py"
+                              }
+                            ],
+                            "subdir_analyses": {}
+                          },
+                          "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/agent/prompt": {
+                            "raw_response": "模拟响应: 已处理长度为581的prompt",
+                            "file_analyses": [
+                              {
+                                "raw_response": "模拟响应: 已处理长度为3752的prompt",
+                                "file_path": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/agent/prompt/service.py"
+                              }
+                            ],
+                            "subdir_analyses": {}
+                          }
+                        }
+                      },
+                      "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/tree": {
+                        "raw_response": "模拟响应: 已处理长度为1070的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2256的prompt",
+                            "file_path": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/tree/views.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为9180的prompt",
+                            "file_path": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/tree/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为872的prompt",
+                            "file_path": "advanced_ai_agents/single_agent_apps/windows_use_autonomous_agent/windows_use/tree/config.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      }
+                    }
+                  }
+                }
+              },
+              "advanced_ai_agents/single_agent_apps/ai_movie_production_agent": {
+                "raw_response": "模拟响应: 已处理长度为527的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为4121的prompt",
+                    "file_path": "advanced_ai_agents/single_agent_apps/ai_movie_production_agent/movie_production_agent.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/single_agent_apps/ai_system_architect_r1": {
+                "raw_response": "模拟响应: 已处理长度为519的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为14254的prompt",
+                    "file_path": "advanced_ai_agents/single_agent_apps/ai_system_architect_r1/ai_system_architect_r1.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/single_agent_apps/ai_investment_agent": {
+                "raw_response": "模拟响应: 已处理长度为497的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为1819的prompt",
+                    "file_path": "advanced_ai_agents/single_agent_apps/ai_investment_agent/investment_agent.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/single_agent_apps/ai_startup_insight_fire1_agent": {
+                "raw_response": "模拟响应: 已处理长度为559的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为14246的prompt",
+                    "file_path": "advanced_ai_agents/single_agent_apps/ai_startup_insight_fire1_agent/ai_startup_insight_fire1_agent.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/single_agent_apps/ai_lead_generation_agent": {
+                "raw_response": "模拟响应: 已处理长度为529的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为10162的prompt",
+                    "file_path": "advanced_ai_agents/single_agent_apps/ai_lead_generation_agent/ai_lead_generation_agent.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/single_agent_apps/ai_consultant_agent": {
+                "raw_response": "模拟响应: 已处理长度为914的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为553的prompt",
+                    "file_path": "advanced_ai_agents/single_agent_apps/ai_consultant_agent/__init__.py"
+                  },
+                  {
+                    "raw_response": "模拟响应: 已处理长度为476的prompt",
+                    "file_path": "advanced_ai_agents/single_agent_apps/ai_consultant_agent/agent.py"
+                  },
+                  {
+                    "raw_response": "模拟响应: 已处理长度为13128的prompt",
+                    "file_path": "advanced_ai_agents/single_agent_apps/ai_consultant_agent/ai_consultant_agent.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/single_agent_apps/ai_email_gtm_reachout_agent": {
+                "raw_response": "模拟响应: 已处理长度为532的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为34749的prompt",
+                    "file_path": "advanced_ai_agents/single_agent_apps/ai_email_gtm_reachout_agent/ai_email_gtm_reachout.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/single_agent_apps/ai_recipe_meal_planning_agent": {
+                "raw_response": "模拟响应: 已处理长度为554的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为15009的prompt",
+                    "file_path": "advanced_ai_agents/single_agent_apps/ai_recipe_meal_planning_agent/ai_recipe_meal_planning_agent.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/single_agent_apps/ai_meeting_agent": {
+                "raw_response": "模拟响应: 已处理长度为482的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为9658的prompt",
+                    "file_path": "advanced_ai_agents/single_agent_apps/ai_meeting_agent/meeting_agent.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/single_agent_apps/ai_personal_finance_agent": {
+                "raw_response": "模拟响应: 已处理长度为509的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为4005的prompt",
+                    "file_path": "advanced_ai_agents/single_agent_apps/ai_personal_finance_agent/finance_agent.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/single_agent_apps/ai_health_fitness_agent": {
+                "raw_response": "模拟响应: 已处理长度为502的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为10655的prompt",
+                    "file_path": "advanced_ai_agents/single_agent_apps/ai_health_fitness_agent/health_agent.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/single_agent_apps/ai_deep_research_agent": {
+                "raw_response": "模拟响应: 已处理长度为514的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为7195的prompt",
+                    "file_path": "advanced_ai_agents/single_agent_apps/ai_deep_research_agent/deep_research_openai.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/single_agent_apps/ai_journalist_agent": {
+                "raw_response": "模拟响应: 已处理长度为497的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为4707的prompt",
+                    "file_path": "advanced_ai_agents/single_agent_apps/ai_journalist_agent/journalist_agent.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_ai_agents/single_agent_apps/ai_customer_support_agent": {
+                "raw_response": "模拟响应: 已处理长度为527的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为9089的prompt",
+                    "file_path": "advanced_ai_agents/single_agent_apps/ai_customer_support_agent/customer_support_agent.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              }
+            }
+          }
+        }
+      },
+      "mcp_ai_agents": {
+        "raw_response": "模拟响应: 已处理长度为1395的prompt",
+        "file_analyses": [],
+        "subdir_analyses": {
+          "mcp_ai_agents/multi_mcp_agent": {
+            "raw_response": "模拟响应: 已处理长度为414的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为6832的prompt",
+                "file_path": "mcp_ai_agents/multi_mcp_agent/multi_mcp_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "mcp_ai_agents/ai_travel_planner_mcp_agent_team": {
+            "raw_response": "模拟响应: 已处理长度为639的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为14010的prompt",
+                "file_path": "mcp_ai_agents/ai_travel_planner_mcp_agent_team/app.py"
+              },
+              {
+                "raw_response": "模拟响应: 已处理长度为4261的prompt",
+                "file_path": "mcp_ai_agents/ai_travel_planner_mcp_agent_team/calendar_mcp.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "mcp_ai_agents/github_mcp_agent": {
+            "raw_response": "模拟响应: 已处理长度为411的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为6001的prompt",
+                "file_path": "mcp_ai_agents/github_mcp_agent/github_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "mcp_ai_agents/browser_mcp_agent": {
+            "raw_response": "模拟响应: 已处理长度为398的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为6000的prompt",
+                "file_path": "mcp_ai_agents/browser_mcp_agent/main.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "mcp_ai_agents/notion_mcp_agent": {
+            "raw_response": "模拟响应: 已处理长度为419的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为5148的prompt",
+                "file_path": "mcp_ai_agents/notion_mcp_agent/notion_mcp_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          }
+        }
+      },
+      "voice_ai_agents": {
+        "raw_response": "模拟响应: 已处理长度为1222的prompt",
+        "file_analyses": [],
+        "subdir_analyses": {
+          "voice_ai_agents/voice_rag_openaisdk": {
+            "raw_response": "模拟响应: 已处理长度为421的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为15919的prompt",
+                "file_path": "voice_ai_agents/voice_rag_openaisdk/rag_voice.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "voice_ai_agents/ai_audio_tour_agent": {
+            "raw_response": "模拟响应: 已处理长度为933的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为12827的prompt",
+                "file_path": "voice_ai_agents/ai_audio_tour_agent/agent.py"
+              },
+              {
+                "raw_response": "模拟响应: 已处理长度为10535的prompt",
+                "file_path": "voice_ai_agents/ai_audio_tour_agent/manager.py"
+              },
+              {
+                "raw_response": "模拟响应: 已处理长度为4801的prompt",
+                "file_path": "voice_ai_agents/ai_audio_tour_agent/ai_audio_tour_agent.py"
+              },
+              {
+                "raw_response": "模拟响应: 已处理长度为1830的prompt",
+                "file_path": "voice_ai_agents/ai_audio_tour_agent/printer.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "voice_ai_agents/customer_support_voice_agent": {
+            "raw_response": "模拟响应: 已处理长度为486的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为15102的prompt",
+                "file_path": "voice_ai_agents/customer_support_voice_agent/customer_support_voice_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          }
+        }
+      },
+      "starter_ai_agents": {
+        "raw_response": "模拟响应: 已处理长度为4537的prompt",
+        "file_analyses": [],
+        "subdir_analyses": {
+          "starter_ai_agents/gemini_multimodal_agent_demo": {
+            "raw_response": "模拟响应: 已处理长度为473的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为1577的prompt",
+                "file_path": "starter_ai_agents/gemini_multimodal_agent_demo/multimodal_ai_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "starter_ai_agents/ai_blog_to_podcast_agent": {
+            "raw_response": "模拟响应: 已处理长度为465的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为4629的prompt",
+                "file_path": "starter_ai_agents/ai_blog_to_podcast_agent/blog_to_podcast_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "starter_ai_agents/ai_music_generator_agent": {
+            "raw_response": "模拟响应: 已处理长度为465的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为4453的prompt",
+                "file_path": "starter_ai_agents/ai_music_generator_agent/music_generator_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "starter_ai_agents/local_news_agent_openai_swarm": {
+            "raw_response": "模拟响应: 已处理长度为458的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为4789的prompt",
+                "file_path": "starter_ai_agents/local_news_agent_openai_swarm/news_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "starter_ai_agents/mixture_of_agents": {
+            "raw_response": "模拟响应: 已处理长度为436的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为4368的prompt",
+                "file_path": "starter_ai_agents/mixture_of_agents/mixture-of-agents.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "starter_ai_agents/ai_travel_agent": {
+            "raw_response": "模拟响应: 已处理长度为603的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为6461的prompt",
+                "file_path": "starter_ai_agents/ai_travel_agent/local_travel_agent.py"
+              },
+              {
+                "raw_response": "模拟响应: 已处理长度为7237的prompt",
+                "file_path": "starter_ai_agents/ai_travel_agent/travel_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "starter_ai_agents/xai_finance_agent": {
+            "raw_response": "模拟响应: 已处理长度为436的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为1192的prompt",
+                "file_path": "starter_ai_agents/xai_finance_agent/xai_finance_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "starter_ai_agents/opeani_research_agent": {
+            "raw_response": "模拟响应: 已处理长度为443的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为12986的prompt",
+                "file_path": "starter_ai_agents/opeani_research_agent/research_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "starter_ai_agents/ai_startup_trend_analysis_agent": {
+            "raw_response": "模拟响应: 已处理长度为484的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为5202的prompt",
+                "file_path": "starter_ai_agents/ai_startup_trend_analysis_agent/startup_trends_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "starter_ai_agents/ai_data_analysis_agent": {
+            "raw_response": "模拟响应: 已处理长度为447的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为5992的prompt",
+                "file_path": "starter_ai_agents/ai_data_analysis_agent/ai_data_analyst.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "starter_ai_agents/multimodal_ai_agent": {
+            "raw_response": "模拟响应: 已处理长度为645的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为2596的prompt",
+                "file_path": "starter_ai_agents/multimodal_ai_agent/multimodal_reasoning_agent.py"
+              },
+              {
+                "raw_response": "模拟响应: 已处理长度为3137的prompt",
+                "file_path": "starter_ai_agents/multimodal_ai_agent/mutimodal_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "starter_ai_agents/ai_reasoning_agent": {
+            "raw_response": "模拟响应: 已处理长度为635的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为794的prompt",
+                "file_path": "starter_ai_agents/ai_reasoning_agent/local_ai_reasoning_agent.py"
+              },
+              {
+                "raw_response": "模拟响应: 已处理长度为1007的prompt",
+                "file_path": "starter_ai_agents/ai_reasoning_agent/reasoning_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "starter_ai_agents/ai_data_visualisation_agent": {
+            "raw_response": "模拟响应: 已处理长度为486的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为8153的prompt",
+                "file_path": "starter_ai_agents/ai_data_visualisation_agent/ai_data_visualisation_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "starter_ai_agents/ai_meme_generator_agent_browseruse": {
+            "raw_response": "模拟响应: 已处理长度为499的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为5672的prompt",
+                "file_path": "starter_ai_agents/ai_meme_generator_agent_browseruse/ai_meme_generator_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "starter_ai_agents/ai_breakup_recovery_agent": {
+            "raw_response": "模拟响应: 已处理长度为477的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为11514的prompt",
+                "file_path": "starter_ai_agents/ai_breakup_recovery_agent/ai_breakup_recovery_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "starter_ai_agents/web_scrapping_ai_agent": {
+            "raw_response": "模拟响应: 已处理长度为634的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为1537的prompt",
+                "file_path": "starter_ai_agents/web_scrapping_ai_agent/local_ai_scrapper.py"
+              },
+              {
+                "raw_response": "模拟响应: 已处理长度为1503的prompt",
+                "file_path": "starter_ai_agents/web_scrapping_ai_agent/ai_scrapper.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "starter_ai_agents/ai_medical_imaging_agent": {
+            "raw_response": "模拟响应: 已处理长度为459的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为6059的prompt",
+                "file_path": "starter_ai_agents/ai_medical_imaging_agent/ai_medical_imaging.py"
+              }
+            ],
+            "subdir_analyses": {}
+          }
+        }
+      },
+      "advanced_llm_apps": {
+        "raw_response": "模拟响应: 已处理长度为6698的prompt",
+        "file_analyses": [],
+        "subdir_analyses": {
+          "advanced_llm_apps/chat_with_X_tutorials": {
+            "raw_response": "模拟响应: 已处理长度为2218的prompt",
+            "file_analyses": [],
+            "subdir_analyses": {
+              "advanced_llm_apps/chat_with_X_tutorials/chat_with_research_papers": {
+                "raw_response": "模拟响应: 已处理长度为757的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为1103的prompt",
+                    "file_path": "advanced_llm_apps/chat_with_X_tutorials/chat_with_research_papers/chat_arxiv_llama3.py"
+                  },
+                  {
+                    "raw_response": "模拟响应: 已处理长度为1400的prompt",
+                    "file_path": "advanced_llm_apps/chat_with_X_tutorials/chat_with_research_papers/chat_arxiv.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_llm_apps/chat_with_X_tutorials/chat_with_github": {
+                "raw_response": "模拟响应: 已处理长度为716的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为2644的prompt",
+                    "file_path": "advanced_llm_apps/chat_with_X_tutorials/chat_with_github/chat_github_llama3.py"
+                  },
+                  {
+                    "raw_response": "模拟响应: 已处理长度为1642的prompt",
+                    "file_path": "advanced_llm_apps/chat_with_X_tutorials/chat_with_github/chat_github.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_llm_apps/chat_with_X_tutorials/chat_with_youtube_videos": {
+                "raw_response": "模拟响应: 已处理长度为513的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为3305的prompt",
+                    "file_path": "advanced_llm_apps/chat_with_X_tutorials/chat_with_youtube_videos/chat_youtube.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_llm_apps/chat_with_X_tutorials/chat_with_gmail": {
+                "raw_response": "模拟响应: 已处理长度为482的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为1802的prompt",
+                    "file_path": "advanced_llm_apps/chat_with_X_tutorials/chat_with_gmail/chat_gmail.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_llm_apps/chat_with_X_tutorials/chat_with_substack": {
+                "raw_response": "模拟响应: 已处理长度为497的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为1878的prompt",
+                    "file_path": "advanced_llm_apps/chat_with_X_tutorials/chat_with_substack/chat_substack.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf": {
+                "raw_response": "模拟响应: 已处理长度为910的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为3048的prompt",
+                    "file_path": "advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf/chat_pdf_llama3.2.py"
+                  },
+                  {
+                    "raw_response": "模拟响应: 已处理长度为1478的prompt",
+                    "file_path": "advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf/chat_pdf.py"
+                  },
+                  {
+                    "raw_response": "模拟响应: 已处理长度为1830的prompt",
+                    "file_path": "advanced_llm_apps/chat_with_X_tutorials/chat_with_pdf/chat_pdf_llama3.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              }
+            }
+          },
+          "advanced_llm_apps/chat-with-tarots": {
+            "raw_response": "模拟响应: 已处理长度为621的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为5965的prompt",
+                "file_path": "advanced_llm_apps/chat-with-tarots/app.py"
+              }
+            ],
+            "subdir_analyses": {
+              "advanced_llm_apps/chat-with-tarots/helpers": {
+                "raw_response": "模拟响应: 已处理长度为441的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为3326的prompt",
+                    "file_path": "advanced_llm_apps/chat-with-tarots/helpers/help_func.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              }
+            }
+          },
+          "advanced_llm_apps/cursor_ai_experiments": {
+            "raw_response": "模拟响应: 已处理长度为1319的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为1756的prompt",
+                "file_path": "advanced_llm_apps/cursor_ai_experiments/ai_web_scrapper.py"
+              },
+              {
+                "raw_response": "模拟响应: 已处理长度为1804的prompt",
+                "file_path": "advanced_llm_apps/cursor_ai_experiments/chatgpt_clone_llama3.py"
+              },
+              {
+                "raw_response": "模拟响应: 已处理长度为5770的prompt",
+                "file_path": "advanced_llm_apps/cursor_ai_experiments/multi_agent_researcher.py"
+              }
+            ],
+            "subdir_analyses": {
+              "advanced_llm_apps/cursor_ai_experiments/llm_router_app": {
+                "raw_response": "模拟响应: 已处理长度为479的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为2073的prompt",
+                    "file_path": "advanced_llm_apps/cursor_ai_experiments/llm_router_app/llm_router.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_llm_apps/cursor_ai_experiments/local_chatgpt_clone": {
+                "raw_response": "模拟响应: 已处理长度为514的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为1766的prompt",
+                    "file_path": "advanced_llm_apps/cursor_ai_experiments/local_chatgpt_clone/chatgpt_clone_llama3.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              }
+            }
+          },
+          "advanced_llm_apps/gpt_oss_critique_improvement_loop": {
+            "raw_response": "模拟响应: 已处理长度为476的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为8427的prompt",
+                "file_path": "advanced_llm_apps/gpt_oss_critique_improvement_loop/streamlit_app.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "advanced_llm_apps/llm_finetuning_tutorials": {
+            "raw_response": "模拟响应: 已处理长度为502的prompt",
+            "file_analyses": [],
+            "subdir_analyses": {
+              "advanced_llm_apps/llm_finetuning_tutorials/llama3.2_finetuning": {
+                "raw_response": "模拟响应: 已处理长度为517的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为2013的prompt",
+                    "file_path": "advanced_llm_apps/llm_finetuning_tutorials/llama3.2_finetuning/finetune_llama3.2.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              }
+            }
+          },
+          "advanced_llm_apps/llm_apps_with_memory_tutorials": {
+            "raw_response": "模拟响应: 已处理长度为1786的prompt",
+            "file_analyses": [],
+            "subdir_analyses": {
+              "advanced_llm_apps/llm_apps_with_memory_tutorials/local_chatgpt_with_memory": {
+                "raw_response": "模拟响应: 已处理长度为559的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为5504的prompt",
+                    "file_path": "advanced_llm_apps/llm_apps_with_memory_tutorials/local_chatgpt_with_memory/local_chatgpt_memory.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_llm_apps/llm_apps_with_memory_tutorials/multi_llm_memory": {
+                "raw_response": "模拟响应: 已处理长度为524的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为3893的prompt",
+                    "file_path": "advanced_llm_apps/llm_apps_with_memory_tutorials/multi_llm_memory/multi_llm_memory.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_llm_apps/llm_apps_with_memory_tutorials/llama3_stateful_chat": {
+                "raw_response": "模拟响应: 已处理长度为538的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为1921的prompt",
+                    "file_path": "advanced_llm_apps/llm_apps_with_memory_tutorials/llama3_stateful_chat/local_llama3_chat.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_llm_apps/llm_apps_with_memory_tutorials/ai_travel_agent_memory": {
+                "raw_response": "模拟响应: 已处理长度为548的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为3959的prompt",
+                    "file_path": "advanced_llm_apps/llm_apps_with_memory_tutorials/ai_travel_agent_memory/travel_agent_memory.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_llm_apps/llm_apps_with_memory_tutorials/llm_app_personalized_memory": {
+                "raw_response": "模拟响应: 已处理长度为553的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为2806的prompt",
+                    "file_path": "advanced_llm_apps/llm_apps_with_memory_tutorials/llm_app_personalized_memory/llm_app_memory.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "advanced_llm_apps/llm_apps_with_memory_tutorials/ai_arxiv_agent_memory": {
+                "raw_response": "模拟响应: 已处理长度为549的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为3210的prompt",
+                    "file_path": "advanced_llm_apps/llm_apps_with_memory_tutorials/ai_arxiv_agent_memory/ai_arxiv_agent_memory.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              }
+            }
+          }
+        }
+      },
+      "rag_tutorials": {
+        "raw_response": "模拟响应: 已处理长度为5171的prompt",
+        "file_analyses": [],
+        "subdir_analyses": {
+          "rag_tutorials/local_hybrid_search_rag": {
+            "raw_response": "模拟响应: 已处理长度为429的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为11086的prompt",
+                "file_path": "rag_tutorials/local_hybrid_search_rag/local_main.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "rag_tutorials/qwen_local_rag": {
+            "raw_response": "模拟响应: 已处理长度为422的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为20943的prompt",
+                "file_path": "rag_tutorials/qwen_local_rag/qwen_local_rag_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "rag_tutorials/rag_chain": {
+            "raw_response": "模拟响应: 已处理长度为372的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为7728的prompt",
+                "file_path": "rag_tutorials/rag_chain/app.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "rag_tutorials/agentic_rag_math_agent": {
+            "raw_response": "模拟响应: 已处理长度为1246的prompt",
+            "file_analyses": [],
+            "subdir_analyses": {
+              "rag_tutorials/agentic_rag_math_agent/data": {
+                "raw_response": "模拟响应: 已处理长度为449的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为633的prompt",
+                    "file_path": "rag_tutorials/agentic_rag_math_agent/data/load_gsm8k_data.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "rag_tutorials/agentic_rag_math_agent/rag": {
+                "raw_response": "模拟响应: 已处理长度为795的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为6038的prompt",
+                    "file_path": "rag_tutorials/agentic_rag_math_agent/rag/guardrails.py"
+                  },
+                  {
+                    "raw_response": "模拟响应: 已处理长度为5487的prompt",
+                    "file_path": "rag_tutorials/agentic_rag_math_agent/rag/query_router.py"
+                  },
+                  {
+                    "raw_response": "模拟响应: 已处理长度为2358的prompt",
+                    "file_path": "rag_tutorials/agentic_rag_math_agent/rag/vector.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              },
+              "rag_tutorials/agentic_rag_math_agent/app": {
+                "raw_response": "模拟响应: 已处理长度为614的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为1871的prompt",
+                    "file_path": "rag_tutorials/agentic_rag_math_agent/app/benchmark.py"
+                  },
+                  {
+                    "raw_response": "模拟响应: 已处理长度为4932的prompt",
+                    "file_path": "rag_tutorials/agentic_rag_math_agent/app/streamlit.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              }
+            }
+          },
+          "rag_tutorials/deepseek_local_rag_agent": {
+            "raw_response": "模拟响应: 已处理长度为448的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为20836的prompt",
+                "file_path": "rag_tutorials/deepseek_local_rag_agent/deepseek_rag_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "rag_tutorials/autonomous_rag": {
+            "raw_response": "模拟响应: 已处理长度为395的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为6411的prompt",
+                "file_path": "rag_tutorials/autonomous_rag/autorag.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "rag_tutorials/llama3.1_local_rag": {
+            "raw_response": "模拟响应: 已处理长度为429的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为3518的prompt",
+                "file_path": "rag_tutorials/llama3.1_local_rag/llama3.1_local_rag.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "rag_tutorials/rag_agent_cohere": {
+            "raw_response": "模拟响应: 已处理长度为420的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为13124的prompt",
+                "file_path": "rag_tutorials/rag_agent_cohere/rag_agent_cohere.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "rag_tutorials/ai_blog_search": {
+            "raw_response": "模拟响应: 已处理长度为388的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为12497的prompt",
+                "file_path": "rag_tutorials/ai_blog_search/app.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "rag_tutorials/hybrid_search_rag": {
+            "raw_response": "模拟响应: 已处理长度为399的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为10817的prompt",
+                "file_path": "rag_tutorials/hybrid_search_rag/main.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "rag_tutorials/vision_rag": {
+            "raw_response": "模拟响应: 已处理长度为390的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为26687的prompt",
+                "file_path": "rag_tutorials/vision_rag/vision_rag.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "rag_tutorials/local_rag_agent": {
+            "raw_response": "模拟响应: 已处理长度为414的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为1605的prompt",
+                "file_path": "rag_tutorials/local_rag_agent/local_rag_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "rag_tutorials/agentic_rag_gpt5": {
+            "raw_response": "模拟响应: 已处理长度为419的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为7972的prompt",
+                "file_path": "rag_tutorials/agentic_rag_gpt5/agentic_rag_gpt5.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "rag_tutorials/rag-as-a-service": {
+            "raw_response": "模拟响应: 已处理长度为401的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为8174的prompt",
+                "file_path": "rag_tutorials/rag-as-a-service/rag_app.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "rag_tutorials/corrective_rag": {
+            "raw_response": "模拟响应: 已处理长度为410的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为16084的prompt",
+                "file_path": "rag_tutorials/corrective_rag/corrective_rag.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "rag_tutorials/gemini_agentic_rag": {
+            "raw_response": "模拟响应: 已处理长度为430的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为18505的prompt",
+                "file_path": "rag_tutorials/gemini_agentic_rag/agentic_rag_gemini.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "rag_tutorials/agentic_rag": {
+            "raw_response": "模拟响应: 已处理长度为390的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为1387的prompt",
+                "file_path": "rag_tutorials/agentic_rag/rag_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "rag_tutorials/agentic_rag_with_reasoning": {
+            "raw_response": "模拟响应: 已处理长度为455的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为8741的prompt",
+                "file_path": "rag_tutorials/agentic_rag_with_reasoning/rag_reasoning_agent.py"
+              }
+            ],
+            "subdir_analyses": {}
+          },
+          "rag_tutorials/rag_database_routing": {
+            "raw_response": "模拟响应: 已处理长度为440的prompt",
+            "file_analyses": [
+              {
+                "raw_response": "模拟响应: 已处理长度为15832的prompt",
+                "file_path": "rag_tutorials/rag_database_routing/rag_database_routing.py"
+              }
+            ],
+            "subdir_analyses": {}
+          }
+        }
+      },
+      "ai_agent_framework_crash_course": {
+        "raw_response": "模拟响应: 已处理长度为15582的prompt",
+        "file_analyses": [],
+        "subdir_analyses": {
+          "ai_agent_framework_crash_course/google_adk_crash_course": {
+            "raw_response": "模拟响应: 已处理长度为14926的prompt",
+            "file_analyses": [],
+            "subdir_analyses": {
+              "ai_agent_framework_crash_course/google_adk_crash_course/3_structured_output_agent": {
+                "raw_response": "模拟响应: 已处理长度为1735的prompt",
+                "file_analyses": [],
+                "subdir_analyses": {
+                  "ai_agent_framework_crash_course/google_adk_crash_course/3_structured_output_agent/3_1_customer_support_ticket_agent": {
+                    "raw_response": "模拟响应: 已处理长度为851的prompt",
+                    "file_analyses": [],
+                    "subdir_analyses": {
+                      "ai_agent_framework_crash_course/google_adk_crash_course/3_structured_output_agent/3_1_customer_support_ticket_agent/customer_support_agent": {
+                        "raw_response": "模拟响应: 已处理长度为1093的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为479的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/3_structured_output_agent/3_1_customer_support_ticket_agent/customer_support_agent/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2318的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/3_structured_output_agent/3_1_customer_support_ticket_agent/customer_support_agent/agent.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      }
+                    }
+                  },
+                  "ai_agent_framework_crash_course/google_adk_crash_course/3_structured_output_agent/3_2_email_agent": {
+                    "raw_response": "模拟响应: 已处理长度为794的prompt",
+                    "file_analyses": [],
+                    "subdir_analyses": {
+                      "ai_agent_framework_crash_course/google_adk_crash_course/3_structured_output_agent/3_2_email_agent/email_generator_agent": {
+                        "raw_response": "模拟响应: 已处理长度为998的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为460的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/3_structured_output_agent/3_2_email_agent/email_generator_agent/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为1511的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/3_structured_output_agent/3_2_email_agent/email_generator_agent/agent.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      }
+                    }
+                  }
+                }
+              },
+              "ai_agent_framework_crash_course/google_adk_crash_course/8_simple_multi_agent": {
+                "raw_response": "模拟响应: 已处理长度为733的prompt",
+                "file_analyses": [],
+                "subdir_analyses": {
+                  "ai_agent_framework_crash_course/google_adk_crash_course/8_simple_multi_agent/multi_agent_researcher": {
+                    "raw_response": "模拟响应: 已处理长度为898的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为452的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/8_simple_multi_agent/multi_agent_researcher/__init__.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为4705的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/8_simple_multi_agent/multi_agent_researcher/agent.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  }
+                }
+              },
+              "ai_agent_framework_crash_course/google_adk_crash_course/9_multi_agent_patterns": {
+                "raw_response": "模拟响应: 已处理长度为1589的prompt",
+                "file_analyses": [],
+                "subdir_analyses": {
+                  "ai_agent_framework_crash_course/google_adk_crash_course/9_multi_agent_patterns/9_1_sequential_agent": {
+                    "raw_response": "模拟响应: 已处理长度为889的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为5041的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/9_multi_agent_patterns/9_1_sequential_agent/app.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为6538的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/9_multi_agent_patterns/9_1_sequential_agent/agent.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  },
+                  "ai_agent_framework_crash_course/google_adk_crash_course/9_multi_agent_patterns/9_3_parallel_agent": {
+                    "raw_response": "模拟响应: 已处理长度为879的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为2583的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/9_multi_agent_patterns/9_3_parallel_agent/app.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为4537的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/9_multi_agent_patterns/9_3_parallel_agent/agent.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  },
+                  "ai_agent_framework_crash_course/google_adk_crash_course/9_multi_agent_patterns/9_2_loop_agent": {
+                    "raw_response": "模拟响应: 已处理长度为859的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为2945的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/9_multi_agent_patterns/9_2_loop_agent/app.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为8890的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/9_multi_agent_patterns/9_2_loop_agent/agent.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  }
+                }
+              },
+              "ai_agent_framework_crash_course/google_adk_crash_course/2_model_agnostic_agent": {
+                "raw_response": "模拟响应: 已处理长度为1182的prompt",
+                "file_analyses": [],
+                "subdir_analyses": {
+                  "ai_agent_framework_crash_course/google_adk_crash_course/2_model_agnostic_agent/2_2_anthropic_adk_agent": {
+                    "raw_response": "模拟响应: 已处理长度为913的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为443的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/2_model_agnostic_agent/2_2_anthropic_adk_agent/__init__.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为1884的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/2_model_agnostic_agent/2_2_anthropic_adk_agent/agent.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  },
+                  "ai_agent_framework_crash_course/google_adk_crash_course/2_model_agnostic_agent/2_1_openai_adk_agent": {
+                    "raw_response": "模拟响应: 已处理长度为898的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为440的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/2_model_agnostic_agent/2_1_openai_adk_agent/__init__.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为1824的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/2_model_agnostic_agent/2_1_openai_adk_agent/agent.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  }
+                }
+              },
+              "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent": {
+                "raw_response": "模拟响应: 已处理长度为5498的prompt",
+                "file_analyses": [],
+                "subdir_analyses": {
+                  "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_1_builtin_tools": {
+                    "raw_response": "模拟响应: 已处理长度为1220的prompt",
+                    "file_analyses": [],
+                    "subdir_analyses": {
+                      "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_1_builtin_tools/code_exec_agent": {
+                        "raw_response": "模拟响应: 已处理长度为943的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为449的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_1_builtin_tools/code_exec_agent/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2238的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_1_builtin_tools/code_exec_agent/agent.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      },
+                      "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_1_builtin_tools/search_agent": {
+                        "raw_response": "模拟响应: 已处理长度为928的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为445的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_1_builtin_tools/search_agent/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为1956的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_1_builtin_tools/search_agent/agent.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      }
+                    }
+                  },
+                  "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_3_thirdparty_tools": {
+                    "raw_response": "模拟响应: 已处理长度为1235的prompt",
+                    "file_analyses": [],
+                    "subdir_analyses": {
+                      "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_3_thirdparty_tools/langchain_agent": {
+                        "raw_response": "模拟响应: 已处理长度为958的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为452的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_3_thirdparty_tools/langchain_agent/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为2658的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_3_thirdparty_tools/langchain_agent/agent.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      },
+                      "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_3_thirdparty_tools/crewai_agent": {
+                        "raw_response": "模拟响应: 已处理长度为943的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为448的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_3_thirdparty_tools/crewai_agent/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为4468的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_3_thirdparty_tools/crewai_agent/agent.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      }
+                    }
+                  },
+                  "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_4_mcp_tools": {
+                    "raw_response": "模拟响应: 已处理长度为1208的prompt",
+                    "file_analyses": [],
+                    "subdir_analyses": {
+                      "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_4_mcp_tools/filesystem_agent": {
+                        "raw_response": "模拟响应: 已处理长度为928的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为446的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_4_mcp_tools/filesystem_agent/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为3308的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_4_mcp_tools/filesystem_agent/agent.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      },
+                      "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_4_mcp_tools/firecrawl_agent": {
+                        "raw_response": "模拟响应: 已处理长度为923的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为459的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_4_mcp_tools/firecrawl_agent/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为5974的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_4_mcp_tools/firecrawl_agent/agent.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      }
+                    }
+                  },
+                  "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_2_function_tools": {
+                    "raw_response": "模拟响应: 已处理长度为1591的prompt",
+                    "file_analyses": [],
+                    "subdir_analyses": {
+                      "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_2_function_tools/calculator_agent": {
+                        "raw_response": "模拟响应: 已处理长度为1264的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为451的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_2_function_tools/calculator_agent/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为3074的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_2_function_tools/calculator_agent/agent.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为9948的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_2_function_tools/calculator_agent/tools.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      },
+                      "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_2_function_tools/utility_agent": {
+                        "raw_response": "模拟响应: 已处理长度为1244的prompt",
+                        "file_analyses": [
+                          {
+                            "raw_response": "模拟响应: 已处理长度为451的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_2_function_tools/utility_agent/__init__.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为4252的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_2_function_tools/utility_agent/agent.py"
+                          },
+                          {
+                            "raw_response": "模拟响应: 已处理长度为14492的prompt",
+                            "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/4_tool_using_agent/4_2_function_tools/utility_agent/tools.py"
+                          }
+                        ],
+                        "subdir_analyses": {}
+                      }
+                    }
+                  }
+                }
+              },
+              "ai_agent_framework_crash_course/google_adk_crash_course/6_callbacks": {
+                "raw_response": "模拟响应: 已处理长度为1580的prompt",
+                "file_analyses": [],
+                "subdir_analyses": {
+                  "ai_agent_framework_crash_course/google_adk_crash_course/6_callbacks/6_1_agent_lifecycle_callbacks": {
+                    "raw_response": "模拟响应: 已处理长度为879的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为5247的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/6_callbacks/6_1_agent_lifecycle_callbacks/app.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为4571的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/6_callbacks/6_1_agent_lifecycle_callbacks/agent.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  },
+                  "ai_agent_framework_crash_course/google_adk_crash_course/6_callbacks/6_2_llm_interaction_callbacks": {
+                    "raw_response": "模拟响应: 已处理长度为879的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为4059的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/6_callbacks/6_2_llm_interaction_callbacks/app.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为6427的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/6_callbacks/6_2_llm_interaction_callbacks/agent.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  },
+                  "ai_agent_framework_crash_course/google_adk_crash_course/6_callbacks/6_3_tool_execution_callbacks": {
+                    "raw_response": "模拟响应: 已处理长度为874的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为4892的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/6_callbacks/6_3_tool_execution_callbacks/app.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为5564的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/6_callbacks/6_3_tool_execution_callbacks/agent.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  }
+                }
+              },
+              "ai_agent_framework_crash_course/google_adk_crash_course/5_memory_agent": {
+                "raw_response": "模拟响应: 已处理长度为1178的prompt",
+                "file_analyses": [],
+                "subdir_analyses": {
+                  "ai_agent_framework_crash_course/google_adk_crash_course/5_memory_agent/5_1_in_memory_conversation_agent": {
+                    "raw_response": "模拟响应: 已处理长度为909的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为1966的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/5_memory_agent/5_1_in_memory_conversation_agent/app.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为2652的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/5_memory_agent/5_1_in_memory_conversation_agent/agent.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  },
+                  "ai_agent_framework_crash_course/google_adk_crash_course/5_memory_agent/5_2_persistent_conversation_agent": {
+                    "raw_response": "模拟响应: 已处理长度为914的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为2369的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/5_memory_agent/5_2_persistent_conversation_agent/app.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为2977的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/5_memory_agent/5_2_persistent_conversation_agent/agent.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  }
+                }
+              },
+              "ai_agent_framework_crash_course/google_adk_crash_course/1_starter_agent": {
+                "raw_response": "模拟响应: 已处理长度为718的prompt",
+                "file_analyses": [],
+                "subdir_analyses": {
+                  "ai_agent_framework_crash_course/google_adk_crash_course/1_starter_agent/creative_writing_agent": {
+                    "raw_response": "模拟响应: 已处理长度为873的prompt",
+                    "file_analyses": [
+                      {
+                        "raw_response": "模拟响应: 已处理长度为447的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/1_starter_agent/creative_writing_agent/__init__.py"
+                      },
+                      {
+                        "raw_response": "模拟响应: 已处理长度为1277的prompt",
+                        "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/1_starter_agent/creative_writing_agent/agent.py"
+                      }
+                    ],
+                    "subdir_analyses": {}
+                  }
+                }
+              },
+              "ai_agent_framework_crash_course/google_adk_crash_course/7_plugins": {
+                "raw_response": "模拟响应: 已处理长度为719的prompt",
+                "file_analyses": [
+                  {
+                    "raw_response": "模拟响应: 已处理长度为2477的prompt",
+                    "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/7_plugins/app.py"
+                  },
+                  {
+                    "raw_response": "模拟响应: 已处理长度为5888的prompt",
+                    "file_path": "ai_agent_framework_crash_course/google_adk_crash_course/7_plugins/agent.py"
+                  }
+                ],
+                "subdir_analyses": {}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
